@@ -10,7 +10,7 @@
 
 **3.	User Stories** ( _As a [type of user], I want [some goal] so that [some reason]_ )
 * As a restaurateur, I want to find Italian restaurants in Bowling Green KY so I can invest my 100,000.
-* As an individual with an idea, I want to find a VC who can invest 00,000 in my idea for starting a Chinese restaurant.
+* As an individual with an idea, I want to find a VC who can invest 500,000 in my idea for starting a Chinese restaurant.
 * [more user stories to come…]
 
 **4.	Sitemap**
