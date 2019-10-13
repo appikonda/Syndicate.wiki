@@ -1,3 +1,6 @@
+# Backend Swagger URLs:
+
+http://syndicate-core.us-east-1.elasticbeanstalk.com/syndicate-core/swagger-ui.html
 
 ***
 ## SQL SERVER
