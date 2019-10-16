@@ -1,0 +1,1 @@
+Enable email and phone verification when user registration is complete.
