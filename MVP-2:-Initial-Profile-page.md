@@ -1,7 +1,8 @@
-1. Username (which will be the email)
-2. First name
-3. Last name
-4. Location of interest
-5. Looking for - Chose from -> Investor or Investment
+1. First name
+2. Last name
+3. Current Location: 
+    - Allow app to "Get location" OR
+    - Chose State and City from a list
+4. Looking for - Chose from -> Investor or Investment
 ***
-6. Display name (optional)
+5. Display name (optional)
